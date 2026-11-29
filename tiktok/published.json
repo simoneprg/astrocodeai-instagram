@@ -368,8 +368,8 @@
     "last_try": "2026-11-28T19:30:14.140041+00:00"
   },
   "2026-11-28-us-mercury-sagittarius-honesty": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261128233058F2E710BAB36EADE0BC6A\"}}",
-    "last_try": "2026-11-28T23:30:45.703331+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261129004909E1F893865B65DE0447A7\"}}",
+    "last_try": "2026-11-29T00:48:54.282624+00:00"
   }
 }
