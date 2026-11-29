@@ -448,5 +448,11 @@
     "media_id": "18183586453444366",
     "published_at": "2026-11-29T17:13:18.641301+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-11-29-us-jupiter-retrograde-second-chances": {
+    "market": "US",
+    "media_id": "18102817982093703",
+    "published_at": "2026-11-29T23:14:22.951198+00:00",
+    "type": "CAROUSEL"
   }
 }
