@@ -386,5 +386,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202611301930312D6C35141B62C70C6B6E\"}}",
     "last_try": "2026-11-30T19:30:17.592012+00:00"
+  },
+  "2026-11-30-us-new-moon-sagittarius-someone-new": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"2026113023303978B75609C31059F45D57\"}}",
+    "last_try": "2026-11-30T23:30:22.083107+00:00"
   }
 }
