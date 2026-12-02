@@ -478,5 +478,11 @@
     "media_id": "18106898111645486",
     "published_at": "2026-12-01T23:17:36.957271+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-02-it-mercurio-sagittario-messaggi": {
+    "market": "IT",
+    "media_id": "17906860602655712",
+    "published_at": "2026-12-02T17:18:46.550869+00:00",
+    "type": "CAROUSEL"
   }
 }
