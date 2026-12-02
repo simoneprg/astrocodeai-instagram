@@ -398,8 +398,8 @@
     "last_try": "2026-12-01T19:34:13.857913+00:00"
   },
   "2026-12-01-us-last-quarter-moon-virgo-work": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261201233125F2E710BAB36EADE8BF22\"}}",
-    "last_try": "2026-12-01T23:31:08.879902+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261202010009334E2ADF0F408F1DD839\"}}",
+    "last_try": "2026-12-02T00:59:56.026915+00:00"
   }
 }
