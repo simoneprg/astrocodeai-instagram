@@ -490,5 +490,11 @@
     "media_id": "18190276108413877",
     "published_at": "2026-12-02T23:19:28.765329+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-03-it-luna-nuova-sagittario-decisioni": {
+    "market": "IT",
+    "media_id": "17981196167931049",
+    "published_at": "2026-12-03T17:40:16.780642+00:00",
+    "type": "CAROUSEL"
   }
 }
