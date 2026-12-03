@@ -416,5 +416,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261203193256BB6416ACA8740FF74DAD\"}}",
     "last_try": "2026-12-03T19:32:42.760814+00:00"
+  },
+  "2026-12-03-us-venus-scorpio-love-money": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261203233208430F7438B518672F9298\"}}",
+    "last_try": "2026-12-03T23:31:55.926459+00:00"
   }
 }
