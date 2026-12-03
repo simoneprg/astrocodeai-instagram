@@ -413,8 +413,8 @@
     "last_try": "2026-12-03T01:42:58.224572+00:00"
   },
   "2026-12-03-it-luna-nuova-sagittario-decisioni": {
-    "attempts": 2,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612031840204F80C47CFB262FEA95E1\"}}",
-    "last_try": "2026-12-03T18:40:04.929238+00:00"
+    "attempts": 3,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261203193256BB6416ACA8740FF74DAD\"}}",
+    "last_try": "2026-12-03T19:32:42.760814+00:00"
   }
 }
