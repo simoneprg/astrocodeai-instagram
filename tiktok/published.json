@@ -411,5 +411,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261203014314B33A52F3A4FEF54705B2\"}}",
     "last_try": "2026-12-03T01:42:58.224572+00:00"
+  },
+  "2026-12-03-it-luna-nuova-sagittario-decisioni": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261203175512F5ADE63A52FD55E5675D\"}}",
+    "last_try": "2026-12-03T17:54:56.267769+00:00"
   }
 }
