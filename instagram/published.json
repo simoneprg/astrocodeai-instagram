@@ -502,5 +502,11 @@
     "media_id": "18218099704362345",
     "published_at": "2026-12-03T23:19:36.482273+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-04-it-marte-vergine-lavoro": {
+    "market": "IT",
+    "media_id": "17956379634309992",
+    "published_at": "2026-12-04T17:14:59.482200+00:00",
+    "type": "CAROUSEL"
   }
 }
