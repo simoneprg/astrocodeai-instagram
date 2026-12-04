@@ -508,5 +508,11 @@
     "media_id": "17956379634309992",
     "published_at": "2026-12-04T17:14:59.482200+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-04-us-rising-sign-same-type": {
+    "market": "US",
+    "media_id": "18120435296093834",
+    "published_at": "2026-12-04T23:13:52.293322+00:00",
+    "type": "CAROUSEL"
   }
 }
