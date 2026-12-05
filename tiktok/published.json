@@ -428,8 +428,8 @@
     "last_try": "2026-12-04T19:30:38.751697+00:00"
   },
   "2026-12-04-us-rising-sign-same-type": {
-    "attempts": 2,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261205004551FCA8D5672C24EB366E77\"}}",
-    "last_try": "2026-12-05T00:45:39.251082+00:00"
+    "attempts": 3,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261205013026D69A7F274AEF2E3B09DF\"}}",
+    "last_try": "2026-12-05T01:30:10.450553+00:00"
   }
 }
