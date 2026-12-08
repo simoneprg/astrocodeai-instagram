@@ -433,8 +433,8 @@
     "last_try": "2026-12-05T01:30:10.450553+00:00"
   },
   "2026-12-08-it-giove-retrogrado-seconda-occasione": {
-    "attempts": 2,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261208183217A2F5E1518B0857EFCD65\"}}",
-    "last_try": "2026-12-08T18:32:03.582131+00:00"
+    "attempts": 3,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612081930283EC18BC6D21A73CC6590\"}}",
+    "last_try": "2026-12-08T19:30:15.234460+00:00"
   }
 }
