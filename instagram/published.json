@@ -532,5 +532,11 @@
     "media_id": "18116110589216645",
     "published_at": "2026-12-09T17:15:41.215845+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-09-us-jupiter-retrograde-career": {
+    "market": "US",
+    "media_id": "18102036263395752",
+    "published_at": "2026-12-09T23:15:16.930128+00:00",
+    "type": "CAROUSEL"
   }
 }
