@@ -446,5 +446,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261209193207B3A23CA91AC155C5F65B\"}}",
     "last_try": "2026-12-09T19:31:54.998073+00:00"
+  },
+  "2026-12-09-us-jupiter-retrograde-career": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612092330563E2F373245DB4D2320AF\"}}",
+    "last_try": "2026-12-09T23:30:42.814592+00:00"
   }
 }
