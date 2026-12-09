@@ -526,5 +526,11 @@
     "media_id": "17921513667521960",
     "published_at": "2026-12-08T23:13:36.643675+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-09-it-venere-scorpione-gelosia": {
+    "market": "IT",
+    "media_id": "18116110589216645",
+    "published_at": "2026-12-09T17:15:41.215845+00:00",
+    "type": "CAROUSEL"
   }
 }
