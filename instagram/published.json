@@ -538,5 +538,11 @@
     "media_id": "18102036263395752",
     "published_at": "2026-12-09T23:15:16.930128+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-10-it-marte-quadrato-mercurio-litigi": {
+    "market": "IT",
+    "media_id": "18155200432481995",
+    "published_at": "2026-12-10T17:17:38.286578+00:00",
+    "type": "CAROUSEL"
   }
 }
