@@ -463,8 +463,8 @@
     "last_try": "2026-12-11T01:34:39.791673+00:00"
   },
   "2026-12-11-it-nettuno-diretto-illusioni": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261211173141D69C85499D4B76A6DF8F\"}}",
-    "last_try": "2026-12-11T17:31:27.984628+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261211183544FB959A9A1BFF48C75F6F\"}}",
+    "last_try": "2026-12-11T18:35:30.673108+00:00"
   }
 }
