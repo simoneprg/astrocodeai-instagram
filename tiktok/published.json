@@ -466,5 +466,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612111931174AF127AF74FE30AE9F11\"}}",
     "last_try": "2026-12-11T19:31:03.923478+00:00"
+  },
+  "2026-12-11-us-mercury-trine-saturn-talk": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612112330536C2BEBB720AEBF4B5C7B\"}}",
+    "last_try": "2026-12-11T23:30:41.211189+00:00"
   }
 }
