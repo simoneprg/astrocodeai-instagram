@@ -568,5 +568,11 @@
     "media_id": "17942627082126330",
     "published_at": "2026-12-12T17:14:32.019815+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-12-us-venus-scorpio-ex": {
+    "market": "US",
+    "media_id": "18102557612116513",
+    "published_at": "2026-12-12T23:14:57.262512+00:00",
+    "type": "CAROUSEL"
   }
 }
