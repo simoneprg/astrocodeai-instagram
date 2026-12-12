@@ -473,8 +473,8 @@
     "last_try": "2026-12-12T01:33:35.285063+00:00"
   },
   "2026-12-12-it-sole-capricorno-lavoro": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261212173035AF2C9C306E28669C21E0\"}}",
-    "last_try": "2026-12-12T17:30:23.459843+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261212183508DCD999A4B12486A317EE\"}}",
+    "last_try": "2026-12-12T18:34:55.942069+00:00"
   }
 }
