@@ -478,8 +478,8 @@
     "last_try": "2026-12-12T19:30:19.570448+00:00"
   },
   "2026-12-12-us-venus-scorpio-ex": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261212233104884FC7E16217BC395A63\"}}",
-    "last_try": "2026-12-12T23:30:51.044425+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612130057276CEB65A6DC56C94599AF\"}}",
+    "last_try": "2026-12-13T00:57:14.773763+00:00"
   }
 }
