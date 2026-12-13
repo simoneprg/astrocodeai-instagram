@@ -483,8 +483,8 @@
     "last_try": "2026-12-13T01:34:19.584706+00:00"
   },
   "2026-12-13-it-luna-piena-cancro-emozioni": {
-    "attempts": 2,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612131835433EA443D6A8A69FD41BF0\"}}",
-    "last_try": "2026-12-13T18:35:30.570261+00:00"
+    "attempts": 3,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"2026121319303351D838FD8699703A3AC2\"}}",
+    "last_try": "2026-12-13T19:30:20.400116+00:00"
   }
 }
