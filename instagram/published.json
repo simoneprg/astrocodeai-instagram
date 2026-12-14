@@ -592,5 +592,11 @@
     "media_id": "18137267365788093",
     "published_at": "2026-12-14T17:17:10.700328+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-14-us-sun-trine-jupiter-money": {
+    "market": "US",
+    "media_id": "18014088719777765",
+    "published_at": "2026-12-14T23:16:31.940179+00:00",
+    "type": "CAROUSEL"
   }
 }
