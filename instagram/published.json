@@ -598,5 +598,11 @@
     "media_id": "18014088719777765",
     "published_at": "2026-12-14T23:16:31.940179+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-15-it-sole-sagittario-decisioni": {
+    "market": "IT",
+    "media_id": "17981401253934220",
+    "published_at": "2026-12-15T17:16:17.947204+00:00",
+    "type": "CAROUSEL"
   }
 }
