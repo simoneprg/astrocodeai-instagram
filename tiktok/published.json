@@ -498,8 +498,8 @@
     "last_try": "2026-12-14T19:30:51.885220+00:00"
   },
   "2026-12-14-us-sun-trine-jupiter-money": {
-    "attempts": 2,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612150052430344CFA81E828534B4E4\"}}",
-    "last_try": "2026-12-15T00:52:31.440587+00:00"
+    "attempts": 3,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612150133292F4A1EC19595724E2DEC\"}}",
+    "last_try": "2026-12-15T01:33:18.728084+00:00"
   }
 }
