@@ -503,8 +503,8 @@
     "last_try": "2026-12-15T01:33:18.728084+00:00"
   },
   "2026-12-15-it-sole-sagittario-decisioni": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261215173212A7D25EEB3EF225AEBD4A\"}}",
-    "last_try": "2026-12-15T17:31:58.856223+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"2026121518381842874187721718C07C04\"}}",
+    "last_try": "2026-12-15T18:38:04.113901+00:00"
   }
 }
