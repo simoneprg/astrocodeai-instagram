@@ -610,5 +610,11 @@
     "media_id": "17947714017382979",
     "published_at": "2026-12-15T23:16:46.091568+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-16-it-mercurio-capricorno-soldi": {
+    "market": "IT",
+    "media_id": "18113930861251270",
+    "published_at": "2026-12-16T17:12:18.215560+00:00",
+    "type": "CAROUSEL"
   }
 }
