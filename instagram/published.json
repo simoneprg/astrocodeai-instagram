@@ -628,5 +628,11 @@
     "media_id": "18157972063540738",
     "published_at": "2026-12-17T17:12:28.831121+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-17-us-jupiter-rx-career": {
+    "market": "US",
+    "media_id": "18040586201889817",
+    "published_at": "2026-12-17T23:12:13.806008+00:00",
+    "type": "CAROUSEL"
   }
 }
