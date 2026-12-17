@@ -518,8 +518,8 @@
     "last_try": "2026-12-16T19:30:47.161953+00:00"
   },
   "2026-12-16-us-full-moon-cancer-letting-go": {
-    "attempts": 2,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261217004223D072DDC789CE3D0EE927\"}}",
-    "last_try": "2026-12-17T00:42:14.350974+00:00"
+    "attempts": 3,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612170130277C6EEEE208F49319EDE1\"}}",
+    "last_try": "2026-12-17T01:30:18.458269+00:00"
   }
 }
