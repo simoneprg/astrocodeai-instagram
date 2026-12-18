@@ -640,5 +640,11 @@
     "media_id": "18084088583416682",
     "published_at": "2026-12-18T17:13:16.354075+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-18-us-capricorn-season-commit": {
+    "market": "US",
+    "media_id": "17896205490459231",
+    "published_at": "2026-12-18T23:11:50.083422+00:00",
+    "type": "CAROUSEL"
   }
 }
