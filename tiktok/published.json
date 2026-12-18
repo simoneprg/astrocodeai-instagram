@@ -528,8 +528,8 @@
     "last_try": "2026-12-17T19:30:12.014984+00:00"
   },
   "2026-12-17-us-jupiter-rx-career": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261217233103E7FDF6E5B2FA6E193477\"}}",
-    "last_try": "2026-12-17T23:30:54.571239+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261218004136DC5F5D07063AFB2A1517\"}}",
+    "last_try": "2026-12-18T00:41:24.783754+00:00"
   }
 }
