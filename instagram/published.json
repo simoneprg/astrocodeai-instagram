@@ -652,5 +652,11 @@
     "media_id": "18139239415661852",
     "published_at": "2026-12-19T17:11:20.416960+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-19-us-mercury-sagittarius-texts": {
+    "market": "US",
+    "media_id": "18135862357692896",
+    "published_at": "2026-12-19T23:11:53.731297+00:00",
+    "type": "CAROUSEL"
   }
 }
