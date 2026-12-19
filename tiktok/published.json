@@ -538,8 +538,8 @@
     "last_try": "2026-12-18T19:30:27.117891+00:00"
   },
   "2026-12-18-us-capricorn-season-commit": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612182330284E525BDD17D3DC3AABF3\"}}",
-    "last_try": "2026-12-18T23:30:18.725927+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261219004055C081F60667EF19327C7C\"}}",
+    "last_try": "2026-12-19T00:40:46.993215+00:00"
   }
 }
