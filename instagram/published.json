@@ -658,5 +658,11 @@
     "media_id": "18135862357692896",
     "published_at": "2026-12-19T23:11:53.731297+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-20-it-sole-capricorno-lavoro": {
+    "market": "IT",
+    "media_id": "18120534914604875",
+    "published_at": "2026-12-20T17:16:49.048363+00:00",
+    "type": "CAROUSEL"
   }
 }
