@@ -670,5 +670,10 @@
     "media_id": "18657514198053855",
     "published_at": "2026-12-20T23:15:08.797008+00:00",
     "type": "CAROUSEL"
+  },
+  "2026-12-22-it-luna-piena-cancro-non-detti": {
+    "attempts": 1,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Tuesday, 22-Dec-26 09:13:11 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Axy2BZOIcQgI16ebxxTBK9K\"}}",
+    "last_try": "2026-12-22T17:12:30.936927+00:00"
   }
 }
