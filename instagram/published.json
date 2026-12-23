@@ -685,5 +685,10 @@
     "attempts": 3,
     "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Wednesday, 23-Dec-26 11:12:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AC_mbEUcpnRyr7zWYvumklb\"}}",
     "last_try": "2026-12-23T19:12:38.704871+00:00"
+  },
+  "2026-12-23-us-mars-virgo-holiday-fights": {
+    "attempts": 1,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Wednesday, 23-Dec-26 15:14:47 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AfIkdKGI9f1DH5EivFgzEA1\"}}",
+    "last_try": "2026-12-23T23:14:10.888646+00:00"
   }
 }
