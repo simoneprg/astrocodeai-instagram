@@ -586,5 +586,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261224193058161C1D85A46581F9C1EF\"}}",
     "last_try": "2026-12-24T19:30:49.632580+00:00"
+  },
+  "2026-12-24-us-full-moon-cancer-let-go": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612242330321CAB7C9639182180AEDC\"}}",
+    "last_try": "2026-12-24T23:30:23.791432+00:00"
   }
 }
