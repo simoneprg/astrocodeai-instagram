@@ -692,8 +692,8 @@
     "last_try": "2026-12-24T01:15:07.530960+00:00"
   },
   "2026-12-24-it-mercurio-capricorno-soldi": {
-    "attempts": 2,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Thursday, 24-Dec-26 10:16:13 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ApdHeRq3zyHO2z8OpX2WPcD\"}}",
-    "last_try": "2026-12-24T18:16:12.963775+00:00"
+    "attempts": 3,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Thursday, 24-Dec-26 11:11:46 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ap8-P51MP3QBb_MMgDeLj7x\"}}",
+    "last_try": "2026-12-24T19:11:46.533717+00:00"
   }
 }
