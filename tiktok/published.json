@@ -578,8 +578,8 @@
     "last_try": "2026-12-23T19:30:15.243339+00:00"
   },
   "2026-12-23-us-mars-virgo-holiday-fights": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261223233024C081F60667EF194A14EB\"}}",
-    "last_try": "2026-12-23T23:30:17.288520+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261224004237B755EDD5BD93395B5C7E\"}}",
+    "last_try": "2026-12-24T00:42:30.732085+00:00"
   }
 }
