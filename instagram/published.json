@@ -697,8 +697,8 @@
     "last_try": "2026-12-24T19:11:46.533717+00:00"
   },
   "2026-12-24-us-full-moon-cancer-let-go": {
-    "attempts": 2,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Thursday, 24-Dec-26 16:31:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A6SL3LyYH4LCC7B5l105B3A\"}}",
-    "last_try": "2026-12-25T00:31:50.645435+00:00"
+    "attempts": 3,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Thursday, 24-Dec-26 17:15:06 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AiIEIkRSghSJhApQm22kB_Q\"}}",
+    "last_try": "2026-12-25T01:15:05.980527+00:00"
   }
 }
