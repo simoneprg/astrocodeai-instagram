@@ -712,8 +712,8 @@
     "last_try": "2026-12-26T01:14:02.001514+00:00"
   },
   "2026-12-26-it-marte-vergine-litigi": {
-    "attempts": 2,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Saturday, 26-Dec-26 10:14:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1d2l_bNFQDmxCjZEiB0aqI\"}}",
-    "last_try": "2026-12-26T18:14:59.833710+00:00"
+    "attempts": 3,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Saturday, 26-Dec-26 11:11:15 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AU8uG8PlPSDMAhMMPr2PQ8b\"}}",
+    "last_try": "2026-12-26T19:11:15.305141+00:00"
   }
 }
