@@ -613,8 +613,8 @@
     "last_try": "2026-12-27T01:30:08.659143+00:00"
   },
   "2026-12-27-it-venere-sagittario-nuovo-amore": {
-    "attempts": 1,
-    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261227173022AB35CF2AE9211C8E93EE\"}}",
-    "last_try": "2026-12-27T17:30:13.934069+00:00"
+    "attempts": 2,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"202612271831101B98A03D0951926CA141\"}}",
+    "last_try": "2026-12-27T18:31:04.738823+00:00"
   }
 }
