@@ -717,8 +717,8 @@
     "last_try": "2026-12-26T19:11:15.305141+00:00"
   },
   "2026-12-26-us-capricorn-season-career": {
-    "attempts": 1,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Saturday, 26-Dec-26 15:12:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ah18Aiq_jXeVyNgfZoBWtrA\"}}",
-    "last_try": "2026-12-26T23:12:16.509337+00:00"
+    "attempts": 2,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Saturday, 26-Dec-26 16:34:15 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AYKDNA5Z-HOS5M29d13b2Hg\"}}",
+    "last_try": "2026-12-27T00:34:15.515286+00:00"
   }
 }
