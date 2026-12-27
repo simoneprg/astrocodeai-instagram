@@ -722,8 +722,8 @@
     "last_try": "2026-12-27T01:14:15.495267+00:00"
   },
   "2026-12-27-it-venere-sagittario-nuovo-amore": {
-    "attempts": 2,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Sunday, 27-Dec-26 10:15:20 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaZwt6409rGTMPyiiRNWd18\"}}",
-    "last_try": "2026-12-27T18:15:19.812521+00:00"
+    "attempts": 3,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Sunday, 27-Dec-26 11:11:04 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGDUDocb5wn55LS_EIQwQc-\"}}",
+    "last_try": "2026-12-27T19:11:04.781575+00:00"
   }
 }
