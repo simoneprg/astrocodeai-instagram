@@ -732,8 +732,8 @@
     "last_try": "2026-12-28T01:15:48.259643+00:00"
   },
   "2026-12-29-it-luna-nuova-capricorno-decisioni": {
-    "attempts": 1,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Tuesday, 29-Dec-26 09:18:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALsUHwCp1tWhDvvtZtWkal7\"}}",
-    "last_try": "2026-12-29T17:17:48.914531+00:00"
+    "attempts": 2,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Tuesday, 29-Dec-26 10:17:23 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ApX8BHstGgsPyr6evf0fMTt\"}}",
+    "last_try": "2026-12-29T18:17:22.753074+00:00"
   }
 }
