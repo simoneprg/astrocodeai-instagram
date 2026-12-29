@@ -735,5 +735,10 @@
     "attempts": 3,
     "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Tuesday, 29-Dec-26 11:13:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALeDbcdqpQ1wQXG48EMv8Vg\"}}",
     "last_try": "2026-12-29T19:13:25.538144+00:00"
+  },
+  "2026-12-29-us-mars-retrograde-unfinished": {
+    "attempts": 1,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Tuesday, 29-Dec-26 15:13:56 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AfYv0lgI62jkaSUL7AvH5qO\"}}",
+    "last_try": "2026-12-29T23:13:19.470474+00:00"
   }
 }
