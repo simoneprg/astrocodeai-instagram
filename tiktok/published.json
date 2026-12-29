@@ -626,5 +626,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261229193027B10784C5B9C90795FDB7\"}}",
     "last_try": "2026-12-29T19:30:21.668072+00:00"
+  },
+  "2026-12-29-us-mars-retrograde-unfinished": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261229233029A1AC14E13C7988CC9BB0\"}}",
+    "last_try": "2026-12-29T23:30:22.461187+00:00"
   }
 }
