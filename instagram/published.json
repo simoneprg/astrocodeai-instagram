@@ -740,5 +740,10 @@
     "attempts": 3,
     "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Tuesday, 29-Dec-26 17:15:14 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGfLurJdX4NYsLFyM1nUigU\"}}",
     "last_try": "2026-12-30T01:15:14.148933+00:00"
+  },
+  "2026-12-30-it-saturno-ariete-lavoro": {
+    "attempts": 1,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Wednesday, 30-Dec-26 09:14:01 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABF4IdEkUfP7gGCIDaFevAf\"}}",
+    "last_try": "2026-12-30T17:13:21.966700+00:00"
   }
 }
