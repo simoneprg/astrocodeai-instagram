@@ -631,5 +631,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261230013036C08783A0240D70F4C43D\"}}",
     "last_try": "2026-12-30T01:30:28.517028+00:00"
+  },
+  "2026-12-30-it-saturno-ariete-lavoro": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261230173034469C8DC3B89AAA8E1CBB\"}}",
+    "last_try": "2026-12-30T17:30:25.665163+00:00"
   }
 }
