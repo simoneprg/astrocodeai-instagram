@@ -641,5 +641,10 @@
     "attempts": 3,
     "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"20261231013035FF632F7EE2D73CF4744B\"}}",
     "last_try": "2026-12-31T01:30:29.217585+00:00"
+  },
+  "2026-12-31-it-mercurio-sole-messaggi": {
+    "attempts": 1,
+    "last_error": "post/publish/content/init/: 403 {\"error\":{\"code\":\"unaudited_client_can_only_post_to_private_accounts\",\"message\":\"Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/\",\"log_id\":\"2026123117303600E211D9D770179C338C\"}}",
+    "last_try": "2026-12-31T17:30:26.728281+00:00"
   }
 }
