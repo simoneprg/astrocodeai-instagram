@@ -747,8 +747,8 @@
     "last_try": "2026-12-30T19:12:32.602881+00:00"
   },
   "2026-12-30-us-venus-scorpio-midnight-kiss": {
-    "attempts": 2,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Wednesday, 30-Dec-26 16:31:12 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvePsD06-0BTBnM9b80mGBY\"}}",
-    "last_try": "2026-12-31T00:31:12.206837+00:00"
+    "attempts": 3,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Wednesday, 30-Dec-26 17:15:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AEGMRf1h2TqRKMiXgASKbZg\"}}",
+    "last_try": "2026-12-31T01:15:08.312914+00:00"
   }
 }
