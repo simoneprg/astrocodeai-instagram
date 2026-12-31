@@ -752,8 +752,8 @@
     "last_try": "2026-12-31T01:15:08.312914+00:00"
   },
   "2026-12-31-it-mercurio-sole-messaggi": {
-    "attempts": 1,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Thursday, 31-Dec-26 09:13:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AyFdf-pGkN4KJhR3clff0I5\"}}",
-    "last_try": "2026-12-31T17:12:45.016262+00:00"
+    "attempts": 2,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Thursday, 31-Dec-26 10:16:16 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AZbfaY7RcAwRh5EYrNAWge6\"}}",
+    "last_try": "2026-12-31T18:16:16.281048+00:00"
   }
 }
