@@ -762,8 +762,8 @@
     "last_try": "2027-01-01T01:15:42.367894+00:00"
   },
   "2027-01-01-it-venere-giove-soldi": {
-    "attempts": 1,
-    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Friday, 01-Jan-27 09:13:00 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABwehmJHgd0cNgEt4cWuB1t\"}}",
-    "last_try": "2027-01-01T17:12:20.860497+00:00"
+    "attempts": 2,
+    "last_error": "POST 17841479091914395/media: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Monday, 21-Dec-26 05:52:45 PST. The current time is Friday, 01-Jan-27 10:15:10 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AEL7AdjAad2ajBeC4htSDUa\"}}",
+    "last_try": "2027-01-01T18:15:10.767830+00:00"
   }
 }
